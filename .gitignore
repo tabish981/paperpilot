@@ -20,11 +20,11 @@ desktop.ini
 *.swp
 *.swo
 
-# React Native
-mobile/android/app/build/
-mobile/android/.gradle/
-mobile/ios/Pods/
-mobile/ios/build/
+# Android Studio
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
 *.apk
 *.aab
 *.ipa

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PaperPilot" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/pp_primary</item>
+        <item name="colorOnPrimary">@color/pp_text</item>
+        <item name="colorSurface">@color/pp_surface</item>
+        <item name="colorOnSurface">@color/pp_text</item>
+        <item name="android:windowBackground">@color/pp_background</item>
+        <item name="android:statusBarColor">@color/pp_background</item>
+        <item name="android:navigationBarColor">@color/pp_surface</item>
+    </style>
+</resources>
+

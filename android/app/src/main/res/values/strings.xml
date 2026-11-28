@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PaperPilot</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_docs">Docs</string>
+    <string name="nav_queue">Queue</string>
+    <string name="nav_printers">Printers</string>
+    <string name="nav_settings">Settings</string>
+</resources>
+

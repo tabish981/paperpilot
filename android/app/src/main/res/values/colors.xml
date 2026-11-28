@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pp_background">#0B0F14</color>
+    <color name="pp_surface">#141B24</color>
+    <color name="pp_surface_elevated">#1C2531</color>
+    <color name="pp_border">#263140</color>
+    <color name="pp_primary">#3B82F6</color>
+    <color name="pp_success">#10B981</color>
+    <color name="pp_warning">#F59E0B</color>
+    <color name="pp_error">#EF4444</color>
+    <color name="pp_text">#F3F4F6</color>
+    <color name="pp_text_muted">#9CA3AF</color>
+</resources>
+

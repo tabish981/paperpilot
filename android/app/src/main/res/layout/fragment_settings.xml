@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pp_background"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:text="Settings"
+            android:textColor="@color/pp_text"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- Server URL Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Backend Server URL"
+                android:textColor="@color/pp_text"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Use http://127.0.0.1:5000 for Termux on this phone, or your PC/server LAN IP."
+                android:textColor="@color/pp_text_muted"
+                android:textSize="12sp" />
+
+            <EditText
+                android:id="@+id/et_server_url"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="@color/pp_primary"
+                android:hint="http://127.0.0.1:5000"
+                android:inputType="textUri"
+                android:textColor="@color/pp_text"
+                android:textColorHint="@color/pp_text_muted" />
+
+            <Button
+                android:id="@+id/btn_save_server_url"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="@color/pp_primary"
+                android:text="Save &amp; Test Connection"
+                android:textColor="@color/pp_text" />
+        </LinearLayout>
+
+        <!-- Automation Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="Automation &amp; Cost Rates"
+                android:textColor="@color/pp_text"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/sw_auto_print"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Auto-print when printer reachable"
+                android:textColor="@color/pp_text" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/sw_smart_image_pdf"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Smart Image-to-PDF conversion"
+                android:textColor="@color/pp_text" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Battery Cutoff (%)"
+                android:textColor="@color/pp_text_muted"
+                android:textSize="12sp" />
+
+            <EditText
+                android:id="@+id/et_battery_cutoff"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:text="15"
+                android:textColor="@color/pp_text" />
+
+            <Button
+                android:id="@+id/btn_save_automation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="@color/pp_surface_elevated"
+                android:text="Save Automation Settings"
+                android:textColor="@color/pp_text" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_create_backup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/pp_surface_elevated"
+            android:text="Create Server Backup"
+            android:textColor="@color/pp_text" />
+
+    </LinearLayout>
+</ScrollView>
+
